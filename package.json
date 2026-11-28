@@ -14,13 +14,13 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "msnodesqlv8": "^6.2.1"
+    "msnodesqlv8": "^6.3.0"
   },
   "devDependencies": {
     "electron": "^44.7.0",
     "electron-builder": "^26.18.0",
-    "vite": "^8.3.5",
-    "vite-plugin-electron": "^1.1.2",
+    "vite": "^8.4.0",
+    "vite-plugin-electron": "^1.2.0",
     "vite-plugin-electron-renderer": "^1.0.0"
   },
   "build": {
